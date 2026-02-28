@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años | Valeria prueba</title>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button id="audio-toggle" class="luxury-audio-btn">
+        <span class="music-icon">✨🎶</span>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="hero-xv">
+        <div class="glass-overlay"></div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <p class="xv-subtitle">Celebra conmigo la magia de mis</p>
+            <h1 class="xv-title">Quince Años</h1>
+            <h2 class="xv-name">Valeria</h2>
+            <p class="xv-date">26 . Diciembre . 2026</p>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </header>
+
+    <section class="countdown-section" data-aos="fade-up">
+        <h3 class="section-title">La cuenta regresiva comenzó</h3>
+        <div id="countdown" class="gold-countdown">
+            </div>
+    </section>
+
+    <section class="timeline-section" data-aos="fade-up">
+        <h3 class="section-title">Nuestro Itinerario</h3>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="time">17:00 Hrs</div>
+                <div class="content">
+                    <h4>Ceremonia Religiosa</h4>
+                    <p>Catedral Basílica</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="time">19:30 Hrs</div>
+                <div class="content">
+                    <h4>Recepción y Coctel</h4>
+                    <p>Hacienda Santo Cristo, Puebla</p>
+                    <a href="https://maps.google.com/?q=Hacienda+Los+Arcangeles" target="_blank" class="btn-gold-outline">Ver Mapa</a>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="time">21:00 Hrs</div>
+                <div class="content">
+                    <h4>El Vals y Cena</h4>
+                    <p>Salón Principal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="details-grid">
+        <div class="detail-card" data-aos="flip-up">
+            <span class="card-icon"></span>
+            <h4>Código de Vestimenta</h4>
+            <p><strong>Etiqueta Rigurosa</strong></p>
+            <p class="small-text">Sugerencia: Vestidos largos y traje formal. <br><em>Por favor, reservar el color Rosa Gold para la quinceañera.</em></p>
+        </div>
+        <div class="detail-card" data-aos="flip-up" data-aos-delay="200">
+            <span class="card-icon"></span>
+            <h4>Mesa de Regalos</h4>
+            <p>Tu presencia es mi mejor regalo, pero si deseas tener un detalle conmigo:</p>
+            <p class="small-text">Liverpool: Evento #123456</p>
+        </div>
+    </section>
+
+    <section class="rsvp-xv" data-aos="zoom-in">
+        <div class="glass-card">
+            <h3 class="section-title">Confirmación</h3>
+            <p>Espero contar con tu presencia en este día tan especial.</p>
+            <a href="https://wa.me/521234567890?text=¡Hola!%20Qué%20emoción,%20confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Valeria.%20Familia:%20" target="_blank" class="btn-gold-solid">Confirmar Asistencia</a>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 100 });
+    </script>
+</body>
+</html>
